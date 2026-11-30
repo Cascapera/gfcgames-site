@@ -81,6 +81,13 @@ nav .soon{color:#6d6253;cursor:default}
 .item-name{font-weight:800;color:var(--bronze2);margin:0}
 .powers{margin:4px 0;padding-left:18px}
 .foot{border-top:1px solid var(--line);margin-top:56px;padding:24px 0;color:var(--muted);font-size:.9rem}
+.social{display:flex;gap:8px;align-items:center}
+.social a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:var(--text);font-weight:700;border-radius:8px;padding:4px}
+.social a:hover{background:var(--bg2)}
+.social img{display:block;width:28px;height:28px}
+.top-social{flex:none}
+.foot-social{flex-wrap:wrap;gap:12px;margin:6px 0 14px}.foot-social a{padding:6px 10px;background:var(--bg2)}
+.follow{margin:0;font-weight:700;color:var(--text)}
 .px{image-rendering:pixelated}
 .filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0 4px;position:sticky;top:60px;z-index:5;background:var(--bg);padding:8px 0}
 .filters input,.filters select{background:var(--bg2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;min-width:0}
